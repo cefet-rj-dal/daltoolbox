@@ -40,8 +40,8 @@ The development version is available on GitHub:
 <https://github.com/cefet-rj-dal/daltoolbox>
 
 ``` r
-library(devtools)
-devtools::install_github("cefet-rj-dal/daltoolbox", force = TRUE, dependencies = FALSE, upgrade = "never")
+# install.packages("pak")
+pak::pak("cefet-rj-dal/daltoolbox")
 ```
 
 ------------------------------------------------------------------------
