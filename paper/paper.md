@@ -44,7 +44,7 @@ authors:
     orcid: 0009-0001-4896-9959
     affiliation: 1
 affiliations:
-  - name: Federal Center for Technological Education of Rio de Janeiro (CEFET/RJ), Brazil
+  - name: Federal University of Science and Innovation of Rio de Janeiro (UFCIRJ), Brazil
     index: 1
   - name: National Laboratory of Scientific Computing (LNCC), Brazil
     index: 2
