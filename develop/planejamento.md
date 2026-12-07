@@ -13,7 +13,7 @@ API de mineração de padrões simplificada, exemplos reestruturados (`notebooks
 
 A documentação normativa de **paridade R↔Python** (`../../pydaltoolbox/develop/parity.md`,
 incluindo o padrão transversal §11) e de **documentação, verificação e auditoria**
-(`../../pydaltoolbox/develop/documentation_authority.md`) é governada pela versão em Python.
+(`../../pydaltoolbox/develop/parity.md` (§4)) é governada pela versão em Python.
 Mudanças de código que afetem a paridade são sempre casadas com o `pydaltoolbox`.
 
 ## Regras permanentes
@@ -27,7 +27,7 @@ Mudanças de código que afetem a paridade são sempre casadas com o `pydaltoolb
 - Trabalhar em `main`, sem branches órfãs.
 - `devtools::document()` regenera `NAMESPACE`/`man`; rodar R de arquivo `.R` via `Rscript --vanilla`.
 - Instalação a partir do GitHub pelo padrão `pak` (`pak::pak("cefet-rj-dal/daltoolbox")`).
-- **Autoridade de documentação e paridade:** seguir `../../pydaltoolbox/develop/documentation_authority.md`
+- **Autoridade de documentação e paridade:** seguir `../../pydaltoolbox/develop/parity.md` (§4)
   e `../../pydaltoolbox/develop/parity.md` (versão Python é a fonte canônica).
 - **Versionamento conduzido pelo Python (Boeing):** o pacote Python (`pydaltoolbox`) lidera a
   sequência Boeing (sempre ao menos uma sequência à frente do R, salvo quando já adiante). A cada
