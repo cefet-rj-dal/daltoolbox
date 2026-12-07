@@ -9,9 +9,7 @@
 > only their input/output paths point at the port. This file records the R-side specifics and the
 > fixes that landed here.
 
-The full methodology (why we do it, the taxonomy of disagreements, how to localize a defect,
-threats to validity) is in `pydaltoolbox/develop/parity.md`; the cross-port uniformization
-standard is `pydaltoolbox/develop/parity-uniformizacao.md`.
+The full methodology and cross-port standard (§11) live in `pydaltoolbox/develop/parity.md`.
 
 ## Method in one paragraph
 

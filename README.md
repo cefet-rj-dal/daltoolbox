@@ -5,9 +5,10 @@
 
 <!-- badges: start -->
 
+[![CRAN status](https://www.r-pkg.org/badges/version/daltoolbox)](https://CRAN.R-project.org/package=daltoolbox)
+![CRAN downloads](https://cranlogs.r-pkg.org/badges/daltoolbox)
 ![GitHub Repo
 stars](https://img.shields.io/github/stars/cefet-rj-dal/daltoolbox?logo=Github)
-![CRAN downloads](https://cranlogs.r-pkg.org/badges/daltoolbox)
 <!-- badges: end -->
 
 DAL Toolbox is an R framework for data analytics workflows. It organizes
@@ -20,8 +21,6 @@ clustering, pattern mining, graphics, and time series prediction. It is
 designed for teaching, experimentation, and applied data science
 projects where the same workflow needs to be reused, compared, and
 extended across methods.
-
-Current package version in this repository: `1.3.767`.
 
 ------------------------------------------------------------------------
 
