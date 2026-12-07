@@ -30,5 +30,5 @@ myfit <- fit_curvature_max()
 res <- transform(myfit, dat$value)
 head(res)
 #>   x         y         yfit
-#> 1 9 -1.609438 9.224359e-08
+#> 1 9 -1.609438 9.326717e-08
 ```
