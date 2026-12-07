@@ -5,7 +5,7 @@ público é `pydaltoolbox`, que espelha suas classes (ver
 `../../pydaltoolbox/develop/parity.md`). Ao concluir um passo, registrar no histórico e
 atualizar este arquivo.
 
-**Estado de partida:** `daltoolbox` **1.4.727** (em `origin/main`), com `UFCIRJ` como instituição,
+**Estado de partida:** `daltoolbox` **1.4.747** (em `origin/main`, pareado com `pydaltoolbox 1.4.747`), com `UFCIRJ` como instituição,
 API de mineração de padrões simplificada, exemplos reestruturados (`notebooks/` → `examples/`, sem
 `.docx`) e paridade R↔Python validada família a família junto do `pydaltoolbox`.
 
