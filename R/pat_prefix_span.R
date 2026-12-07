@@ -24,9 +24,6 @@
 #' Pei, J., Han, J., Mortazavi-Asl, B., Wang, J., Pinto, H., Chen, Q., Dayal, U., & Hsu, M.
 #' (2001). PrefixSpan: Mining Sequential Patterns Efficiently by Prefix-Projected Pattern
 #' Growth. ICDE, 215-224.
-#'
-#' The canonical implementation is maintained in the Python `pydaltoolbox` port; this is a
-#' backport of it.
 #'@examples
 #' seqs <- data.frame(
 #'   sequenceID = c(1,1,1,2,2,3),

@@ -65,7 +65,4 @@ evaluate(pm, seqs_found)$metrics
 Pei, J., Han, J., Mortazavi-Asl, B., Wang, J., Pinto, H., Chen, Q., Dayal, U., & Hsu, M.
 (2001). PrefixSpan: Mining Sequential Patterns Efficiently by Prefix-Projected Pattern
 Growth. ICDE, 215-224.
-
-The canonical implementation is maintained in the Python \code{pydaltoolbox} port; this is a
-backport of it.
 }
