@@ -74,8 +74,12 @@
   : Gaussian mixture model clustering (GMM)
 - [`cluster_hclust()`](https://cefet-rj-dal.github.io/daltoolbox/reference/cluster_hclust.md)
   : Hierarchical clustering
+- [`cluster_hdbscan()`](https://cefet-rj-dal.github.io/daltoolbox/reference/cluster_hdbscan.md)
+  : HDBSCAN
 - [`cluster_kmeans()`](https://cefet-rj-dal.github.io/daltoolbox/reference/cluster_kmeans.md)
   : k-means
+- [`cluster_optics()`](https://cefet-rj-dal.github.io/daltoolbox/reference/cluster_optics.md)
+  : OPTICS
 - [`cluster_pam()`](https://cefet-rj-dal.github.io/daltoolbox/reference/cluster_pam.md)
   : PAM (Partitioning Around Medoids)
 - [`clusterer()`](https://cefet-rj-dal.github.io/daltoolbox/reference/clusterer.md)
@@ -124,6 +128,8 @@
   : Minimum curvature analysis (elbow detection)
 - [`hierarchy_cut()`](https://cefet-rj-dal.github.io/daltoolbox/reference/hierarchy_cut.md)
   : Hierarchy mapping by cut
+- [`imputation_indicator()`](https://cefet-rj-dal.github.io/daltoolbox/reference/imputation_indicator.md)
+  : Missingness indicator
 - [`imputation_predictive()`](https://cefet-rj-dal.github.io/daltoolbox/reference/imputation_predictive.md)
   : Predictive imputation base
 - [`imputation_simple()`](https://cefet-rj-dal.github.io/daltoolbox/reference/imputation_simple.md)

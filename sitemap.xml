@@ -40,7 +40,9 @@
 <url><loc>https://cefet-rj-dal.github.io/daltoolbox/reference/cluster_dbscan.html</loc></url>
 <url><loc>https://cefet-rj-dal.github.io/daltoolbox/reference/cluster_gmm.html</loc></url>
 <url><loc>https://cefet-rj-dal.github.io/daltoolbox/reference/cluster_hclust.html</loc></url>
+<url><loc>https://cefet-rj-dal.github.io/daltoolbox/reference/cluster_hdbscan.html</loc></url>
 <url><loc>https://cefet-rj-dal.github.io/daltoolbox/reference/cluster_kmeans.html</loc></url>
+<url><loc>https://cefet-rj-dal.github.io/daltoolbox/reference/cluster_optics.html</loc></url>
 <url><loc>https://cefet-rj-dal.github.io/daltoolbox/reference/cluster_pam.html</loc></url>
 <url><loc>https://cefet-rj-dal.github.io/daltoolbox/reference/clusterer.html</loc></url>
 <url><loc>https://cefet-rj-dal.github.io/daltoolbox/reference/cluutils.html</loc></url>
@@ -65,6 +67,7 @@
 <url><loc>https://cefet-rj-dal.github.io/daltoolbox/reference/fit_curvature_max.html</loc></url>
 <url><loc>https://cefet-rj-dal.github.io/daltoolbox/reference/fit_curvature_min.html</loc></url>
 <url><loc>https://cefet-rj-dal.github.io/daltoolbox/reference/hierarchy_cut.html</loc></url>
+<url><loc>https://cefet-rj-dal.github.io/daltoolbox/reference/imputation_indicator.html</loc></url>
 <url><loc>https://cefet-rj-dal.github.io/daltoolbox/reference/imputation_predictive.html</loc></url>
 <url><loc>https://cefet-rj-dal.github.io/daltoolbox/reference/imputation_simple.html</loc></url>
 <url><loc>https://cefet-rj-dal.github.io/daltoolbox/reference/imputation_tree.html</loc></url>
