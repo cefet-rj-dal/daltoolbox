@@ -1,0 +1,36 @@
+About the method
+- `imputation_indicator`: adds binary integer (`0`/`1`) indicator columns flagging missing values (`NA`) for columns tracked during `fit()`.
+
+Didactic goal: preserve the missingness signal before applying imputation (`imputation_simple` or `imputation_tree`), without leaking test-set missingness patterns.
+
+Environment setup.
+```{r}
+source(url("https://raw.githubusercontent.com/cefet-rj-dal/daltoolbox/main/examples/seed.R"))
+# install.packages("daltoolbox")
+
+library(daltoolbox)
+```
+
+Create a dataset with missing values.
+```{r}
+iris_na <- datasets::iris
+iris_na$Sepal.Length[c(2, 11, 26)] <- NA
+head(iris_na)
+```
+
+Fit the indicator on the training data and transform.
+```{r}
+ind <- imputation_indicator(features = "missing-only", suffix = "_na")
+ind <- daltoolbox::fit(ind, iris_na)
+out <- daltoolbox::transform(ind, iris_na)
+head(out[, c("Sepal.Length", "Sepal.Length_na")])
+sum(out$Sepal.Length_na)
+```
+
+What to observe
+- Only columns containing `NA` at `fit()` time receive an indicator column when `features = "missing-only"`.
+- The resulting `0`/`1` columns can be combined with downstream imputation in a preprocessing pipeline.
+
+References
+- Little, R. J. A., and Rubin, D. B. (2019). Statistical Analysis with Missing Data (3rd ed.). Wiley.
+- Van Buuren, S. (2018). Flexible Imputation of Missing Data (2nd ed.). CRC Press.

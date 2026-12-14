@@ -1,0 +1,47 @@
+About the method
+- `cluster_optics`: density-based ordering and Xi steepness cluster extraction (`dbscan::optics` + `dbscan::extractXi(..., minimum = TRUE)`), capturing multi-scale cluster structure and labeling sparse points as noise (`0`).
+
+Didactic goal: compare OPTICS with DBSCAN and HDBSCAN on the same `iris` workflow by changing only the clusterer constructor.
+
+Environment setup.
+```{r}
+source(url("https://raw.githubusercontent.com/cefet-rj-dal/daltoolbox/main/examples/seed.R"))
+# install.packages("daltoolbox")
+
+library(daltoolbox)
+```
+
+Load data and separate predictors from the reference labels used only for interpretation.
+```{r}
+iris <- datasets::iris
+x <- iris[, 1:4]
+ref <- iris$Species
+head(x)
+```
+
+Model configuration.
+```{r}
+model <- cluster_optics(minPts = 10, xi = 0.05)
+```
+
+Fit the model and obtain cluster labels.
+```{r}
+set_example_seed()
+model <- daltoolbox::fit(model, x)
+clu <- daltoolbox::cluster(model, x)
+table(clu)
+```
+
+Evaluate the partition.
+```{r}
+eval <- daltoolbox::evaluate(model, clu, ref)
+eval
+```
+
+What to observe
+- `extractXi(..., minimum = TRUE)` extracts leaf clusters and numbers them consecutively `1..k`, leaving sparse points as noise (`0`).
+- Adjusting `xi` controls how steep a reachability drop must be to define a cluster.
+
+References
+- Ankerst, M., Breunig, M. M., Kriegel, H.-P., and Sander, J. (1999). OPTICS: Ordering Points To Identify the Clustering Structure. SIGMOD 1999, 49–60.
+- Schubert, E., and Gertz, M. (2018). Improving the Cluster Structure Extracted from OPTICS Plots. LWDA 2018, 318–329.

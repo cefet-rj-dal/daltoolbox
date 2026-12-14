@@ -1,0 +1,47 @@
+About the method
+- `cluster_hdbscan`: hierarchical density-based clustering that discovers clusters of varying density without requiring a fixed `eps` radius and labels sparse points as noise (`0`).
+
+Didactic goal: extend the density-based clustering line of experiment from DBSCAN to HDBSCAN, keeping the exact same `fit()` / `cluster()` / `evaluate()` workflow.
+
+Environment setup.
+```{r}
+source(url("https://raw.githubusercontent.com/cefet-rj-dal/daltoolbox/main/examples/seed.R"))
+# install.packages("daltoolbox")
+
+library(daltoolbox)
+```
+
+Load data and separate predictors from the reference labels used only for interpretation.
+```{r}
+iris <- datasets::iris
+x <- iris[, 1:4]
+ref <- iris$Species
+head(x)
+```
+
+Model configuration. As with DBSCAN, the internal metric tracks the number of noise points (`noise_points`), while external evaluation compares the partition against `iris$Species`.
+```{r}
+model <- cluster_hdbscan(minPts = 5)
+```
+
+Fit the model and obtain cluster labels.
+```{r}
+set_example_seed()
+model <- daltoolbox::fit(model, x)
+clu <- daltoolbox::cluster(model, x)
+table(clu)
+```
+
+Evaluate the partition.
+```{r}
+eval <- daltoolbox::evaluate(model, clu, ref)
+eval
+```
+
+What to observe
+- HDBSCAN removes the need to choose a global `eps` threshold, relying primarily on `minPts`.
+- Sparse observations can remain labeled as noise (`0`).
+
+References
+- Campello, R. J. G. B., Moulavi, D., and Sander, J. (2013). Density-Based Clustering Based on Hierarchical Density Estimates. PAKDD 2013, 160–172.
+- Zhao, Y., and Karypis, G. (2001). Criterion functions for document clustering.
