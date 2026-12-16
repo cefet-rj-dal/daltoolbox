@@ -43,13 +43,20 @@ print(head(iris_cm))
 ```
 
 ```
-##   Speciessetosa Speciesversicolor Speciesvirginica
-## 1             1                 0                0
-## 2             1                 0                0
-## 3             1                 0                0
-## 4             1                 0                0
-## 5             1                 0                0
-## 6             1                 0                0
+##   Sepal.Length Sepal.Width Petal.Length Petal.Width Species_setosa
+## 1          5.1         3.5          1.4         0.2              1
+## 2          4.9         3.0          1.4         0.2              1
+## 3          4.7         3.2          1.3         0.2              1
+## 4          4.6         3.1          1.5         0.2              1
+## 5          5.0         3.6          1.4         0.2              1
+## 6          5.4         3.9          1.7         0.4              1
+##   Species_versicolor Species_virginica
+## 1                  0                 0
+## 2                  0                 0
+## 3                  0                 0
+## 4                  0                 0
+## 5                  0                 0
+## 6                  0                 0
 ```
 
 
@@ -78,13 +85,13 @@ print(head(iris_cm))
 ```
 
 ```
-##   Speciessetosa Speciesversicolor Speciesvirginica
-## 1             1                 0                0
-## 2             1                 0                0
-## 3             1                 0                0
-## 4             1                 0                0
-## 5             1                 0                0
-## 6             1                 0                0
+##   Species_setosa Species_versicolor Species_virginica
+## 1              1                  0                 0
+## 2              1                  0                 0
+## 3              1                  0                 0
+## 4              1                  0                 0
+## 5              1                  0                 0
+## 6              1                  0                 0
 ```
 
 References

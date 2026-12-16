@@ -1,6 +1,6 @@
-# Distribution, Relationship, Time-Series, and Export Examples
+# Distribution, Relationship, and Export Examples
 
-These plots cover four analytical questions in sequence: the shape of a single variable's distribution, the relationship between variables, ordered/temporal views, and how to export the final chart.
+These plots cover three analytical questions in sequence: the shape of a single variable's distribution, the relationship between variables, and how to export the final chart. Time-series plotting examples live in the companion `tspredit` package.
 
 ## Distribution Analysis
 
@@ -18,12 +18,6 @@ These plots cover four analytical questions in sequence: the shape of a single v
 - [25-relationship-parallel.md](/examples/graphics/distribution/25-relationship-parallel.md) - parallel coordinates for multivariate profile comparison.
 - [26-relationship-pixel.md](/examples/graphics/distribution/26-relationship-pixel.md) - pixel-oriented matrix visualization.
 - [27-relationship-dendrogram.md](/examples/graphics/distribution/27-relationship-dendrogram.md) - dendrogram view of hierarchical structure.
-
-## Time-Oriented Views
-
-- [30-time-series-lines.md](/examples/graphics/distribution/30-time-series-lines.md) - multi-line view for ordered series.
-- [31-time-series-basic.md](/examples/graphics/distribution/31-time-series-basic.md) - simple exploratory time-series display.
-- [32-time-series-forecast.md](/examples/graphics/distribution/32-time-series-forecast.md) - observed series with fit and forecast horizon.
 
 ## Export and Delivery
 

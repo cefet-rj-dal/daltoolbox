@@ -66,7 +66,7 @@ table(clu)
 ```
 ## clu
 ##  1  2 
-## 97 53
+## 53 97
 ```
 
 Evaluate the tuned partition.
@@ -81,8 +81,8 @@ eval
 ## # A tibble: 2 × 4
 ##   x        ce   qtd   ceg
 ##   <fct> <dbl> <int> <dbl>
-## 1 1     0.999    97 0.646
-## 2 2     0.314    53 0.111
+## 1 1     0.314    53 0.111
+## 2 2     0.999    97 0.646
 ## 
 ## $clustering_entropy
 ## [1] 0.757101

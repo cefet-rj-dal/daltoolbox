@@ -14,11 +14,11 @@ library(mclust)
 ```
 
 ```
-## Warning: pacote 'mclust' foi compilado no R versão 4.5.2
+## Warning: pacote 'mclust' foi compilado no R versão 4.5.3
 ```
 
 ```
-## Package 'mclust' version 6.1.2
+## Package 'mclust' version 6.1.4
 ## Type 'citation("mclust")' for citing this R package in publications.
 ```
 

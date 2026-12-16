@@ -30,7 +30,7 @@ library(adabag)
 ```
 
 ```
-## Warning: pacote 'caret' foi compilado no R versão 4.5.1
+## Warning: pacote 'caret' foi compilado no R versão 4.5.3
 ```
 
 ```

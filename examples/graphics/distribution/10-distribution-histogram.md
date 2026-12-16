@@ -110,7 +110,7 @@ library(gridExtra)
 ```
 
 ```
-## Warning: pacote 'gridExtra' foi compilado no R versão 4.5.1
+## Warning: pacote 'gridExtra' foi compilado no R versão 4.5.3
 ```
 
 ```

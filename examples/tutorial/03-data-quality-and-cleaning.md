@@ -117,11 +117,11 @@ cat_encoded
 ```
 
 ```
-##   colorblue colorgreen colorred
-## 1         0          0        1
-## 2         1          0        0
-## 3         0          1        0
-## 4         0          0        1
+##   value color_blue color_green color_red
+## 1    10          0           0         1
+## 2    20          1           0         0
+## 3    15          0           1         0
+## 4    12          0           0         1
 ```
 
 From a teaching perspective, this tutorial matters because many beginners jump directly to modeling. In practice, data quality decisions often shape the experiment before the learner ever sees the data.

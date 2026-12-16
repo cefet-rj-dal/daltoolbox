@@ -59,6 +59,13 @@ predict.reg_rsnns_custom <- function(object, x, ...) {
 
 ``` r
 library(MASS)
+```
+
+```
+## Warning: pacote 'MASS' foi compilado no R versão 4.5.3
+```
+
+``` r
 data(Diabetes)
 
 set_example_seed()

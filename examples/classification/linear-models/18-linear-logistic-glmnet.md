@@ -26,7 +26,7 @@ library(glmnet)
 ```
 
 ```
-## Loaded glmnet 5.0
+## Loaded glmnet 5.2
 ```
 
 Load data, derive a binary target, and inspect.
