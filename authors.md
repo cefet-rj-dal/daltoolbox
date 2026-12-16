@@ -40,13 +40,13 @@ Source:
 
 Ogasawara E, Sa A, Castro A, Santos C, Salles D, Lima J, Tavares L,
 Salles R, Saidy V (2026). *daltoolbox: Leveraging Experiment Lines to
-Data Analytics*. R package version 1.5.747,
+Data Analytics*. R package version 1.5.757,
 <https://cefet-rj-dal.github.io/daltoolbox/>.
 
     @Manual{,
       title = {daltoolbox: Leveraging Experiment Lines to Data Analytics},
       author = {Eduardo Ogasawara and Ana Carolina Sa and Antonio Castro and Caio Santos and Diego Salles and Janio Lima and Lucas Tavares and Rebecca Salles and Vinicius Saidy},
       year = {2026},
-      note = {R package version 1.5.747},
+      note = {R package version 1.5.757},
       url = {https://cefet-rj-dal.github.io/daltoolbox/},
     }
