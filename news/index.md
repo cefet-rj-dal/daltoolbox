@@ -2,6 +2,8 @@
 
 ## daltoolbox 1.5.757
 
+CRAN release: 2026-12-16
+
 ### New Features
 
 - **Missingness Indicator

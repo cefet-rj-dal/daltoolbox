@@ -1,7 +1,7 @@
 # Apriori rules
 
 Frequent itemsets and association rules using
-[`arules::apriori`](https://rdrr.io/pkg/arules/man/apriori.html).
+[`arules::apriori`](https://michael.hahsler.net/arules/reference/apriori.html).
 
 ## Usage
 

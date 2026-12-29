@@ -55,15 +55,15 @@ clu <- cluster(model, iris[, 1:4])
 table(clu)
 #> clu
 #>   1   2 
-#> 100  50 
+#>  50 100 
 eval <- evaluate(model, clu, iris$Species)
 eval
 #> $clusters_entropy
 #> # A tibble: 2 × 4
 #>   x        ce   qtd   ceg
 #>   <fct> <dbl> <int> <dbl>
-#> 1 1         1   100 0.667
-#> 2 2         0    50 0    
+#> 1 1         0    50 0    
+#> 2 2         1   100 0.667
 #> 
 #> $clustering_entropy
 #> [1] 0.6666667
